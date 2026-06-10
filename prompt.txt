@@ -1,0 +1,84 @@
+Create a COMPLETE and ORIGINAL C mini-project called "2D Graphics Editor" using only standard C libraries (stdio.h, stdlib.h, math.h, string.h).
+
+Project Requirements:
+
+1. Canvas:
+   - Use a 2D character array.
+   - Width = 80, Height = 24.
+   - Empty pixels should be represented by '_'.
+   - Drawn pixels should be represented by '*'.
+
+2. Features:
+   - Draw Line
+   - Draw Rectangle
+   - Draw Circle
+   - Draw Triangle
+   - Display Picture
+   - Delete Object
+   - Modify Object
+
+3. Drawing Requirements:
+   - Implement line drawing using Bresenham's Line Algorithm.
+   - Rectangle should be drawn using four lines.
+   - Circle should use Midpoint Circle Algorithm.
+   - Triangle should be drawn by connecting three points using lines.
+   - Create a setPixel() function that safely checks boundaries.
+
+4. Object Management:
+   - Store every object in a structure.
+   - Each object must have:
+       - unique ID
+       - type (line, rectangle, circle, triangle)
+       - coordinates
+   - Maintain an array of objects.
+   - When deleting an object:
+       - remove it from the object list
+       - clear the canvas
+       - redraw all remaining objects
+   - When modifying an object:
+       - update coordinates
+       - redraw entire canvas
+
+5. Menu:
+   1. Draw Line
+   2. Draw Rectangle
+   3. Draw Circle
+   4. Draw Triangle
+   5. Display Picture
+   6. Delete Object
+   7. Modify Object
+   8. List All Objects
+   0. Exit
+
+6. Functions Required:
+   - clearPicture()
+   - displayPicture()
+   - setPixel()
+   - drawLine()
+   - drawRectangle()
+   - drawCircle()
+   - drawTriangle()
+   - addObject()
+   - deleteObject()
+   - modifyObject()
+   - redrawPicture()
+   - listObjects()
+
+7. Additional Requirements:
+   - Use proper structures and modular functions.
+   - Include comments explaining every major function.
+   - Handle invalid input.
+   - Follow good programming practices.
+
+8. Documentation:
+   Also generate:
+   - Project Description
+   - Algorithm
+   - Data Structures Used
+   - Sample Input/Output
+   - GitHub README.md
+
+9. Important:
+   - Do not leave any TODOs.
+   - Provide the FULL source code in one file.
+   - Explain each major section of code after the program.
